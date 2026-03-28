@@ -1,4 +1,4 @@
-i there, I'm Siddhesh Rawat! 👋
+Hi there, I'm Siddhesh Rawat! 👋
 🎓 About Me
 I am a motivated first-year BTech student(CSE Core) at VIT Bhopal University. I’m passionate about leveraging technology to solve real-world problems and am currently building a strong foundation in engineering and software development.
 
